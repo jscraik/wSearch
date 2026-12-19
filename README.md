@@ -5,10 +5,15 @@ script. You choose when to make network calls. Preview a request first with no n
 
 ## Quick Start
 
-Requires **Node.js 22.12.0 or newer** and npm. From any directory:
+Requires **Node.js 22.12.0 or newer**, npm, and Git. Until an npm release includes the API path fix, install from
+the repository. From a directory where you can create a `wSearch` folder:
 
 ```bash
-npm install -g @brainwav/wsearch-cli
+git clone https://github.com/jscraik/wSearch.git
+cd wSearch
+npm ci
+npm run build
+npm install -g --install-links .
 wsearch --print-request entity get Q42
 ```
 
@@ -58,7 +63,7 @@ output format](#output-formats).
 
 ## Install
 
-Use the npm installation in [Quick Start](#quick-start). For a local development checkout, see
+Follow [Quick Start](#quick-start) to install from the repository. For a local development checkout, see
 [Contributing](#contributing).
 
 ## Core Commands
