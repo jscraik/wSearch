@@ -9,7 +9,6 @@ globs:
   - "!.agent/**"
   - "!.github/**"
   - "!ai/**"
-  - "!.greptile/**"
   - "!AGENTS.md"
   - "!CHANGELOG.md"
   - "!CLAUDE.md"
