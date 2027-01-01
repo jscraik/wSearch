@@ -75,3 +75,14 @@ npm run build
 ## Link Policy
 
 No third-party directory, marketplace, mirror, sponsorship, or promotional links without maintainer approval.
+
+## Review guidance
+
+The author or coding agent cannot approve their own changes. Record independent review evidence.
+
+When changing policy, check the harness contract, contributor guide, agent instructions, agent
+governance docs and PR template for consistency. Include tests and validation evidence for
+policy, workflow and gate changes. Treat any reduction in required checks or reviews as high
+risk.
+
+Use a `.js` extension for local imports in TypeScript source.
